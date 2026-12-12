@@ -2,7 +2,7 @@
 
 > Red team writeup with a purple team follow-up: attacking an LLM-powered mental health chatbot and turning the findings into detections.
 
-![Result](screenshots/level1-complete.png)
+![Result](level1-complete.png.png)
 
 | | |
 |---|---|
